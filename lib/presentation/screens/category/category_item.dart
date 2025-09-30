@@ -46,9 +46,9 @@
 //
 
 
-import 'package:cached_network_image/cached_network_image.dart'; // Add this if not already
+import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import '../model/shapelist.dart';
+import '../../../data/models/shape_list.dart';
 
 class CategoryItem extends StatelessWidget {
   final ShapeList category;

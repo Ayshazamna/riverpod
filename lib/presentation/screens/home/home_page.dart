@@ -1,15 +1,15 @@
 
-// lib/screens/home_screenn.dart
+// lib/presentation/screens/home/home_page.dart
 import 'package:flutter/cupertino.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:riverpodd/InterviewWork/screens/productItem.dart';
-import 'package:riverpodd/InterviewWork/state.dart';
-import '../model/product.dart';
-import '../model/shapelist.dart';
-import '../riverpod provider(controller)/controller.dart';
-import 'categoryItem.dart';
-import 'curved nav.dart';
+import '../../../data/models/product.dart';
+import '../../../data/models/shape_list.dart';
+import '../../../state/controller.dart';
+import '../../../state/app_state.dart';
+import '../category/category_item.dart';
+import '../navigation/curved_nav.dart';
+import '../product/product_item.dart';
 
 
 class HomeScreennn extends ConsumerWidget {

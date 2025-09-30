@@ -1,9 +1,9 @@
-// lib/data/providers/api_provider.dart
+// lib/state/controller.dart
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:riverpodd/InterviewWork/model/shapelist.dart';
 
-import '../model/product.dart';
-import '../service/service.dart';
+import '../data/models/product.dart';
+import '../data/models/shape_list.dart';
+import '../data/services/api_service.dart';
 
 final apiServiceProvider = Provider<EyeApiService>((ref) {
   return EyeApiService();

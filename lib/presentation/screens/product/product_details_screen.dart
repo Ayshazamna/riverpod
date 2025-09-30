@@ -773,7 +773,7 @@
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import '../model/product.dart';
+import '../../../data/models/product.dart';
 
 final quantityProvider = StateProvider<int>((ref) => 0);
 final selectedColorProvider = StateProvider<ColorOption?>((ref) => null);

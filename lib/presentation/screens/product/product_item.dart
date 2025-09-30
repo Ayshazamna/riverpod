@@ -78,8 +78,8 @@
 
 import 'package:cached_network_image/cached_network_image.dart';
 import 'package:flutter/material.dart';
-import '../model/product.dart';
-import 'details screen.dart';
+import '../../../data/models/product.dart';
+import 'product_details_screen.dart';
 
 class ProductItem extends StatelessWidget {
   final Productt product;
@@ -144,7 +144,6 @@ class ProductItem extends StatelessWidget {
             ClipRRect(
               borderRadius: const BorderRadius.vertical(top: Radius.circular(12)),
               child: SizedBox(
-                height: 120,
                 width: double.infinity,
                 child: fullImageUrl.isEmpty
                     ? Container(

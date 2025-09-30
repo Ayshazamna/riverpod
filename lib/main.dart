@@ -1,7 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
 
-import 'InterviewWork/screens/homepage.dart';
+import 'presentation/screens/home/home_page.dart';
 
 void main() {
   runApp(

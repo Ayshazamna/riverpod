@@ -1,7 +1,7 @@
-// lib/widgets/curved_navigation_bar.dart
+// lib/presentation/screens/navigation/curved_nav.dart
 import 'package:flutter/material.dart';
 import 'package:flutter_riverpod/flutter_riverpod.dart';
-import 'package:riverpodd/InterviewWork/state.dart';
+import '../../../state/app_state.dart';
 
 class CurvedNavigationBar extends ConsumerWidget {
   final List<CurvedNavigationBarItem> items;

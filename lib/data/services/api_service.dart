@@ -59,10 +59,10 @@
 // }
 
 
-import 'package:dio/dio.dart';
 import 'dart:convert';
-import '../model/product.dart';
-import '../model/shapelist.dart';
+import 'package:dio/dio.dart';
+import '../models/product.dart';
+import '../models/shape_list.dart';
 
 class EyeApiService {
   final Dio _dio;
